@@ -453,20 +453,17 @@ for g in font.shape("office", &ShapeOptions::default())? {
 
 // Feature control: 0 = off, 1 = on, >= 2 selects the n'th alternate
 // for GSUB AlternateSets (e.g. aalt=2).
-let opts = ShapeOptions {
-    features: vec![
-        FeatureSetting::new(*b"liga", 0),
-        FeatureSetting::new(*b"smcp", 1),
-    ],
-    ..ShapeOptions::default()
-};
+let opts = ShapeOptions::default().with_features(vec![
+    FeatureSetting::new(*b"liga", 0),
+    FeatureSetting::new(*b"smcp", 1),
+]);
 let _ = font.shape("Hello", &opts)?;
 
 // Variable fonts: user-scale axis coordinates select the instance —
 // HVAR advance deltas, GPOS VariationIndex deltas (via the GDEF
 // ItemVariationStore), and FeatureVariations condition sets all key
 // off the fvar→avar-normalized tuple.
-let heavy = ShapeOptions { coords: vec![700.0], ..ShapeOptions::default() };
+let heavy = ShapeOptions::default().with_coords(vec![700.0]);
 let _ = font.shape("Hello", &heavy)?;
 # Ok::<(), Box<dyn std::error::Error>>(())
 ```
