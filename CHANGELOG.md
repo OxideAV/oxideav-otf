@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.7](https://github.com/OxideAV/oxideav-otf/compare/v0.1.6...v0.1.7) - 2026-12-13
+
+### Other
+
+- update README examples to use current public APIs
+- Repair rustdoc links and mark literal notation as code
+
 ## [0.1.6](https://github.com/OxideAV/oxideav-otf/compare/v0.1.5...v0.1.6) - 2026-11-15
 
 ### Other
