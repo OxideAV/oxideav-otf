@@ -22,7 +22,7 @@
 //! (ExpertSubset). ISOAdobe resolves every glyph to SID `gid` (the
 //! identity for the first 229 SIDs). Expert and ExpertSubset are
 //! fixed `GID → SID` lists transcribed from TN5176 Appendix C
-//! ([`EXPERT_SIDS`] / [`EXPERT_SUBSET_SIDS`]); a font selecting one
+//! (`EXPERT_SIDS` / `EXPERT_SUBSET_SIDS`); a font selecting one
 //! of them resolves glyph names through the same standard-strings
 //! table the rest of the charset code uses.
 

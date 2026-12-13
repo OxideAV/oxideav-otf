@@ -17,7 +17,7 @@
 //! 0x80). We accept-and-skip these in round 1.
 //!
 //! Round-95 update: the Standard Encoding table (TN5176 Appendix B
-//! §1) is now transcribed in full as [`STANDARD_ENCODING`]. It maps
+//! §1) is now transcribed in full as `STANDARD_ENCODING`. It maps
 //! `code: u8` → `SID: u16`. This is the table the deprecated four-arg
 //! `endchar` (Type 1 `seac`) form uses to resolve its `bchar` and
 //! `achar` glyph-name operands per Adobe TN5177 Appendix C, and we
@@ -26,7 +26,7 @@
 //! detour.
 //!
 //! Round-171 update: the Expert Encoding table (TN5176 Appendix B §2)
-//! is now also transcribed in full as [`EXPERT_ENCODING`]. Same
+//! is now also transcribed in full as `EXPERT_ENCODING`. Same
 //! `code: u8` → `SID: u16` shape; covers the small-cap / oldstyle /
 //! superior / inferior glyph repertoire used by Adobe Multiple Master
 //! and other legacy expert PostScript fonts. Wired into

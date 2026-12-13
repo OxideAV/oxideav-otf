@@ -371,7 +371,7 @@ impl<'a> Iterator for SingleSubstIter<'a> {
 ///
 /// [`Self::substitute`] returns the replacement glyph sequence (if any)
 /// for an input glyph as a borrowed slice of `u16`-valued bytes; use
-/// [`Self::substitute_iter`] for an iterator over the typed `u16`
+/// `Self::substitute_iter` for an iterator over the typed `u16`
 /// outputs.
 #[derive(Debug, Clone, Copy)]
 pub struct MultipleSubst<'a> {
@@ -918,7 +918,7 @@ impl<'a> LigatureSubst<'a> {
     /// `coverageOffset` window, and the trailing `ligatureSetOffsets[]`
     /// array length. The per-LigatureSet and per-Ligature payloads
     /// themselves are validated lazily — [`Self::ligature_set`] and
-    /// [`Self::ligature`] re-validate on each call so a malformed
+    /// `Self::ligature` re-validate on each call so a malformed
     /// inner record can't poison the top-level view.
     pub fn parse(bytes: &'a [u8]) -> Result<Self, Error> {
         let format = read_u16(bytes, 0)?;

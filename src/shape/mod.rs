@@ -19,8 +19,8 @@
 //! The same model runs twice: once against GSUB (substitution — the
 //! glyph buffer mutates) and once against GPOS (positioning — a
 //! parallel array of placements/advances mutates). GSUB lookup
-//! application lives in [`gsub`]; GPOS application in [`gpos`];
-//! buffer + LookupFlag skip filtering in [`buffer`].
+//! application lives in `gsub`; GPOS application in `gpos`;
+//! buffer + LookupFlag skip filtering in `buffer`.
 //!
 //! Scope notes (documented limitations, not spec deviations):
 //! * Horizontal, left-to-right layout only. Script-specific
